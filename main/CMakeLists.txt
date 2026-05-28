@@ -1,0 +1,11 @@
+idf_component_register(
+    SRCS
+        "esp32_ldr.c"
+        "src/ldr_sensor.c"
+        "src/i2c_esclavo.c"
+    INCLUDE_DIRS
+        "inc"
+    REQUIRES
+        driver
+        esp_adc
+        log)
