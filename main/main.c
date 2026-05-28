@@ -5,7 +5,7 @@
 void app_main(void)
 {
     while (true) {
-        printf("Hello from app_main!\n");
+        printf("Ultimo examen de sistemas embebidos 2\n");
         sleep(1);
     }
 }
